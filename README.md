@@ -27,15 +27,7 @@ ClinicalQwen is a research project focused on fine-tuning the Qwen 2.5 large lan
 clinicalqwen/
 ├── notebooks/                   # Training and evaluation notebooks
 │   ├── 01_data_exploration.ipynb
-│   ├── 02_training.ipynb            # Main training notebook (Kaggle)
-│   └── 03_evaluation.ipynb
-│
-├── notes/                       # Learning documentation
-│   ├── 01_transformer_fundamentals.md
-│   ├── 02_attention_mechanism.md
-│   ├── 03_lora_qlora.md
-│   ├── 04_dataset_preparation.md
-│   └── 05_training_dynamics.md
+│   └── 02_training.ipynb        # Main training notebook (Kaggle)
 │
 ├── src/clinicalqwen/            # Source code
 │   ├── data/                    # Data loading and preprocessing
@@ -49,12 +41,8 @@ clinicalqwen/
 │   ├── metrics/                 # Loss curves, accuracy
 │   └── plots/                   # Visualization
 │
-├── app/                         # Gradio demo application
-│   └── demo.py
-│
-└── docs/                        # Additional documentation
-    ├── architecture.md
-    └── methodology.md
+└── app/                         # Gradio demo application
+    └── demo.py
 ```
 
 ## Methodology
@@ -95,7 +83,7 @@ Model performance is evaluated on:
 
 ## Results
 
-Training metrics, loss curves, and ablation study results are documented in the `results/` directory and summarized in the learning notes.
+Training metrics, loss curves, and ablation study results are documented in the `results/` directory.
 
 ## Usage
 
@@ -126,16 +114,6 @@ outputs = model.generate(**inputs, max_new_tokens=256)
 print(tokenizer.decode(outputs[0]))
 ```
 
-## Learning Notes
-
-Detailed technical notes documenting concepts learned during this project:
-
-1. [Transformer Fundamentals](notes/01_transformer_fundamentals.md)
-2. [Attention Mechanism Deep Dive](notes/02_attention_mechanism.md)
-3. [LoRA and QLoRA Explained](notes/03_lora_qlora.md)
-4. [Dataset Preparation for LLMs](notes/04_dataset_preparation.md)
-5. [Training Dynamics and Optimization](notes/05_training_dynamics.md)
-
 ## Dependencies
 
 - Python 3.10+
@@ -154,4 +132,4 @@ Detailed technical notes documenting concepts learned during this project:
 
 ## License
 
-MIT License
+Apache License 2.0
