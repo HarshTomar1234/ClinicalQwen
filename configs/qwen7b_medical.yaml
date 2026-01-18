@@ -1,0 +1,71 @@
+# ClinicalQwen Configuration
+# Fine-tuning Qwen 2.5 7B for Medical Q&A
+
+# Model Configuration
+model:
+  name: "unsloth/Qwen2.5-7B-Instruct-bnb-4bit"
+  max_seq_length: 2048
+  load_in_4bit: true
+  trust_remote_code: true
+
+# LoRA Configuration
+lora:
+  r: 32                    # LoRA rank - higher for complex medical domain
+  alpha: 64                # Scaling factor (2x rank)
+  dropout: 0.05            # Regularization
+  target_modules:
+    - q_proj               # Query projection
+    - k_proj               # Key projection
+    - v_proj               # Value projection
+    - o_proj               # Output projection
+    - gate_proj            # FFN gate (SwiGLU)
+    - up_proj              # FFN up projection
+    - down_proj            # FFN down projection
+  bias: "none"
+
+# Dataset Configuration
+dataset:
+  name: "lavita/medical-qa-datasets"
+  config: "all-processed"
+  max_train_samples: 10000  # null for full dataset
+  max_eval_samples: 500
+  eval_split_ratio: 0.1
+
+# Training Configuration
+training:
+  num_epochs: 2
+  batch_size: 2
+  gradient_accumulation_steps: 8  # Effective batch size: 16
+  learning_rate: 1.0e-4
+  warmup_ratio: 0.05
+  lr_scheduler: "cosine"
+  optimizer: "adamw_8bit"
+  weight_decay: 0.01
+  
+  # Precision
+  fp16: false
+  bf16: true
+  
+  # Checkpointing
+  gradient_checkpointing: true
+  
+  # Logging
+  logging_steps: 10
+  eval_steps: 100
+  save_steps: 200
+  save_total_limit: 2
+
+# Output
+output:
+  dir: "./outputs/clinicalqwen"
+  hub_model_id: null  # Set to push to HF Hub
+
+# System Prompt
+system_prompt: |
+  You are a knowledgeable medical assistant trained to provide accurate, 
+  evidence-based medical information. Always recommend consulting a healthcare 
+  professional for personal medical advice. Be clear, precise, and cite 
+  relevant medical knowledge when applicable.
+
+# Reproducibility
+seed: 42
