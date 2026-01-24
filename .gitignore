@@ -60,9 +60,9 @@ runs/
 
 # Data
 *.csv
-*.json
+# *.json 
 *.parquet
-data/
+/data/
 
 # OS
 .DS_Store
@@ -71,6 +71,9 @@ Thumbs.db
 # Secrets
 .env
 secrets.yaml
+
+# Zip files
+*.zip
 
 # Personal notes (keep private)
 notes/
