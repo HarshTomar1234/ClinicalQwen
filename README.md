@@ -126,7 +126,7 @@ clinicalqwen/
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/clinicalqwen.git
+git clone https://github.com/HarshTomar1234/clinicalqwen.git
 cd clinicalqwen
 
 # Install dependencies
