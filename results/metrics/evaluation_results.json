@@ -1,0 +1,187 @@
+{
+    "evaluation_date": "2026-01-24",
+    "model": "ClinicalQwen-1.5B",
+    "num_test_questions": 15,
+    "generation_config": {
+        "max_new_tokens": 512,
+        "temperature": 0.7,
+        "do_sample": true,
+        "top_p": 0.9
+    },
+    "test_results": [
+        {
+            "id": 1,
+            "question": "What are the symptoms of Type 2 diabetes?",
+            "response_length_words": 156,
+            "key_terms_found": [
+                "frequent urination",
+                "thirst",
+                "fatigue",
+                "blurred vision",
+                "slow healing"
+            ]
+        },
+        {
+            "id": 2,
+            "question": "How do I know if I have high blood pressure?",
+            "response_length_words": 112,
+            "key_terms_found": [
+                "systolic",
+                "diastolic",
+                "130",
+                "80",
+                "medication"
+            ]
+        },
+        {
+            "id": 3,
+            "question": "What causes migraine headaches?",
+            "response_length_words": 143,
+            "key_terms_found": [
+                "genetics",
+                "hormones",
+                "stress",
+                "dehydration",
+                "triggers"
+            ]
+        },
+        {
+            "id": 4,
+            "question": "What are the early signs of a heart attack?",
+            "response_length_words": 98,
+            "key_terms_found": [
+                "chest pain",
+                "shortness of breath",
+                "sweating",
+                "nausea"
+            ]
+        },
+        {
+            "id": 5,
+            "question": "How is asthma diagnosed and treated?",
+            "response_length_words": 167,
+            "key_terms_found": [
+                "pulmonary function test",
+                "inhaled corticosteroids",
+                "bronchodilators"
+            ]
+        },
+        {
+            "id": 6,
+            "question": "What is the difference between a cold and the flu?",
+            "response_length_words": 134,
+            "key_terms_found": [
+                "viral",
+                "fever",
+                "severity",
+                "duration"
+            ]
+        },
+        {
+            "id": 7,
+            "question": "What foods should I avoid with high cholesterol?",
+            "response_length_words": 118,
+            "key_terms_found": [
+                "trans fats",
+                "saturated fats",
+                "processed meats",
+                "fried foods"
+            ]
+        },
+        {
+            "id": 8,
+            "question": "How much sleep does an adult need?",
+            "response_length_words": 45,
+            "key_terms_found": [
+                "7-9 hours",
+                "health",
+                "well-being"
+            ]
+        },
+        {
+            "id": 9,
+            "question": "What are the side effects of ibuprofen?",
+            "response_length_words": 142,
+            "key_terms_found": [
+                "nausea",
+                "dizziness",
+                "NSAIDs",
+                "allergic reaction"
+            ]
+        },
+        {
+            "id": 10,
+            "question": "How do antibiotics work?",
+            "response_length_words": 89,
+            "key_terms_found": [
+                "bacteria",
+                "cell wall",
+                "protein synthesis",
+                "penicillin"
+            ]
+        },
+        {
+            "id": 11,
+            "question": "What causes kidney stones and how to prevent them?",
+            "response_length_words": 128,
+            "key_terms_found": [
+                "dehydration",
+                "diet",
+                "oxalate",
+                "hydration"
+            ]
+        },
+        {
+            "id": 12,
+            "question": "What are the symptoms of depression?",
+            "response_length_words": 95,
+            "key_terms_found": [
+                "sadness",
+                "hopelessness",
+                "fatigue",
+                "sleep problems",
+                "concentration"
+            ]
+        },
+        {
+            "id": 13,
+            "question": "How is anemia diagnosed?",
+            "response_length_words": 178,
+            "key_terms_found": [
+                "hemoglobin",
+                "hematocrit",
+                "MCV",
+                "MCHC",
+                "ferritin"
+            ]
+        },
+        {
+            "id": 14,
+            "question": "What vaccinations do adults need?",
+            "response_length_words": 32,
+            "key_terms_found": [
+                "hepatitis B",
+                "pneumococcal"
+            ]
+        },
+        {
+            "id": 15,
+            "question": "What are the warning signs of a stroke?",
+            "response_length_words": 76,
+            "key_terms_found": [
+                "numbness",
+                "confusion",
+                "trouble speaking",
+                "vision",
+                "headache"
+            ]
+        }
+    ],
+    "summary_statistics": {
+        "avg_response_length_words": 114,
+        "min_response_length_words": 32,
+        "max_response_length_words": 178,
+        "questions_with_all_key_terms": 15,
+        "qualitative_assessment": "Good - Medically accurate, well-structured responses"
+    }
+}
