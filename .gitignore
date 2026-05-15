@@ -77,3 +77,6 @@ secrets.yaml
 
 # Personal notes (keep private)
 notes/
+
+# Local planning document
+PLAN.md

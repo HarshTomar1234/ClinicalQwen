@@ -98,15 +98,15 @@ clinicalqwen/
 │       ├── dataset.py                # Dataset loading utilities
 │       └── formatting.py             # ChatML formatting
 │
-├── notes/                            # Learning documentation
+├── notes/                            # Learning documentation (local only, gitignored)
 │   ├── 01_transformer_fundamentals.md
 │   ├── 02_attention_mechanism.md
 │   ├── 03_lora_qlora.md
 │   ├── 04_dataset_preparation.md
-│   ├── 05_evaluation_metrics.md      # BLEU, ROUGE, BERTScore overview
-│   ├── 06_bleu_score.md              # Deep dive into BLEU
-│   ├── 07_rouge_score.md             # Deep dive into ROUGE
-│   └── 08_bertscore_perplexity.md    # BERTScore & Perplexity
+│   ├── 05_evaluation_metrics.md
+│   ├── 06_bleu_score.md
+│   ├── 07_rouge_score.md
+│   └── 08_bertscore_perplexity.md
 │
 ├── results/
 │   ├── metrics/                      # JSON metrics files

@@ -104,7 +104,7 @@ def generate_response(question: str, max_tokens: int = 512, temperature: float =
         )
     
     response = tokenizer.decode(outputs[0], skip_special_tokens=False)
-    response = response.split("<|im_start|>assistant")[-1].split("<|im_end|}")[0].strip()
+    response = response.split("<|im_start|>assistant")[-1].split("<|im_end|>")[0].strip()
     
     # Clean up any remaining special tokens
     response = response.replace("<|im_end|>", "").strip()
@@ -193,7 +193,7 @@ def create_demo():
         | Dataset | Medical Q&A (5,000 samples) |
         | Training Loss | 1.8986 |
         
-        **GitHub**: [ClinicalQwen Repository](https://github.com/yourusername/clinicalqwen)
+        **GitHub**: [ClinicalQwen Repository](https://github.com/HarshTomar1234/ClinicalQwen)
         """)
     
     return demo
