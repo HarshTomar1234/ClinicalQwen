@@ -6,6 +6,8 @@ Fine-tuned Qwen 2.5 1.5B for Medical Question Answering using QLoRA (Quantized L
 
 ClinicalQwen is a parameter-efficient fine-tuned language model specialized for medical question answering. This project demonstrates practical application of modern LLM fine-tuning techniques on medical domain data.
 
+**Model on HuggingFace Hub**: [HarshTomar1234/ClinicalQwen-1.5B-Medical](https://huggingface.co/HarshTomar1234/ClinicalQwen-1.5B-Medical)
+
 **Key Features:**
 - QLoRA fine-tuning with 4-bit quantization
 - Medical Q&A dataset training (5,000 samples)
@@ -185,9 +187,9 @@ model = AutoModelForCausalLM.from_pretrained(
     device_map="auto",
 )
 
-# Load fine-tuned adapter
-model = PeftModel.from_pretrained(model, "./clinicalqwen-output/adapter")
-tokenizer = AutoTokenizer.from_pretrained("./clinicalqwen-output/adapter")
+# Load fine-tuned adapter from HuggingFace Hub
+model = PeftModel.from_pretrained(model, "HarshTomar1234/ClinicalQwen-1.5B-Medical")
+tokenizer = AutoTokenizer.from_pretrained("HarshTomar1234/ClinicalQwen-1.5B-Medical")
 
 # Generate response
 prompt = "<|im_start|>system\nYou are a medical assistant.<|im_end|>\n<|im_start|>user\nWhat are the symptoms of diabetes?<|im_end|>\n<|im_start|>assistant\n"
