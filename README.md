@@ -6,7 +6,7 @@ Fine-tuned Qwen 2.5 1.5B for Medical Question Answering using QLoRA (Quantized L
 
 ClinicalQwen is a parameter-efficient fine-tuned language model specialized for medical question answering. This project demonstrates practical application of modern LLM fine-tuning techniques on medical domain data.
 
-**Model on HuggingFace Hub**: [HarshTomar1234/ClinicalQwen-1.5B-Medical](https://huggingface.co/HarshTomar1234/ClinicalQwen-1.5B-Medical)
+**Model on HuggingFace Hub**: [Coddieharsh/ClinicalQwen-1.5B-Medical](https://huggingface.co/Coddieharsh/ClinicalQwen-1.5B-Medical)
 
 **Key Features:**
 - QLoRA fine-tuning with 4-bit quantization
@@ -21,10 +21,10 @@ ClinicalQwen is a parameter-efficient fine-tuned language model specialized for 
 |--------|-------|
 | Base Model | Qwen/Qwen2.5-1.5B-Instruct |
 | Fine-tuning Method | QLoRA (4-bit NF4) |
-| Final Loss | 1.8986 |
-| Training Time | 2h 26m 29s |
+| Final Loss | 1.8991 |
+| Training Time | 2h 25m |
 | Total Steps | 313 |
-| Trainable Parameters | 9.2M (0.59% of total) |
+| Trainable Parameters | 9.2M (~1% of total) |
 | Total Parameters | 1,552M |
 | Dataset | lavita/medical-qa-datasets |
 | Samples Used | 5,000 |
@@ -52,19 +52,19 @@ The model was evaluated on 10 medical benchmark questions using multiple metrics
 
 | Metric | Score | Interpretation |
 |--------|-------|----------------|
-| BLEU | 0.0377 | Low (expected - model paraphrases rather than copying) |
-| ROUGE-1 | 0.2161 | Moderate unigram overlap |
-| ROUGE-2 | 0.0862 | Low bigram overlap |
-| ROUGE-L | 0.1775 | Moderate content coverage |
-| BERTScore F1 | 0.5739 | Moderate semantic similarity |
-| Perplexity | 5.51 | Excellent fluency (lower is better) |
-| Keyword Coverage | 72.0% | Good medical vocabulary usage |
+| BLEU | 0.0099 | Low (expected - model paraphrases rather than copying) |
+| ROUGE-1 | 0.1782 | Moderate unigram overlap |
+| ROUGE-2 | 0.0500 | Low bigram overlap |
+| ROUGE-L | 0.1219 | Moderate content coverage |
+| BERTScore F1 | 0.5913 | Moderate semantic similarity |
+| Perplexity | 3.14 | Excellent fluency (lower is better) |
+| Keyword Coverage | 86.0% | Strong medical vocabulary usage |
 
 ### Metric Interpretation
 
 - **BLEU/ROUGE scores are low** because the model generates detailed, paraphrased responses rather than copying reference text verbatim. This is expected behavior for generative models.
-- **Perplexity of 5.51** indicates the model generates fluent, confident text.
-- **72% keyword coverage** shows the model successfully uses relevant medical terminology.
+- **Perplexity of 3.14** indicates the model generates fluent, confident text.
+- **86% keyword coverage** shows the model successfully uses relevant medical terminology.
 - **BERTScore** measures semantic similarity; moderate scores indicate room for improvement with additional training epochs.
 
 ### Recommendations for Improvement
@@ -188,8 +188,8 @@ model = AutoModelForCausalLM.from_pretrained(
 )
 
 # Load fine-tuned adapter from HuggingFace Hub
-model = PeftModel.from_pretrained(model, "HarshTomar1234/ClinicalQwen-1.5B-Medical")
-tokenizer = AutoTokenizer.from_pretrained("HarshTomar1234/ClinicalQwen-1.5B-Medical")
+model = PeftModel.from_pretrained(model, "Coddieharsh/ClinicalQwen-1.5B-Medical")
+tokenizer = AutoTokenizer.from_pretrained("Coddieharsh/ClinicalQwen-1.5B-Medical")
 
 # Generate response
 prompt = "<|im_start|>system\nYou are a medical assistant.<|im_end|>\n<|im_start|>user\nWhat are the symptoms of diabetes?<|im_end|>\n<|im_start|>assistant\n"

@@ -12,7 +12,7 @@ import os
 
 # Configuration
 BASE_MODEL_NAME = "Qwen/Qwen2.5-1.5B-Instruct"
-HUB_MODEL_ID = "HarshTomar1234/ClinicalQwen-1.5B-Medical"
+HUB_MODEL_ID = "Coddieharsh/ClinicalQwen-1.5B-Medical"
 
 # System prompt
 SYSTEM_PROMPT = """You are a knowledgeable medical assistant. Provide accurate, evidence-based medical information. Always recommend consulting a healthcare professional for personal medical advice."""
