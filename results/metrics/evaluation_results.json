@@ -1,187 +1,176 @@
 {
-    "evaluation_date": "2026-01-24",
-    "model": "ClinicalQwen-1.5B",
-    "num_test_questions": 15,
-    "generation_config": {
-        "max_new_tokens": 512,
-        "temperature": 0.7,
-        "do_sample": true,
-        "top_p": 0.9
+  "evaluation_date": "2026-05-16T18:10:34.575858",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct + ClinicalQwen Adapter",
+  "num_questions": 10,
+  "metrics": {
+    "bleu": {
+      "average": 0.0186,
+      "per_question": [
+        0.058,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0199,
+        0.0158,
+        0.0637,
+        0.0284,
+        0.0
+      ]
     },
-    "test_results": [
-        {
-            "id": 1,
-            "question": "What are the symptoms of Type 2 diabetes?",
-            "response_length_words": 156,
-            "key_terms_found": [
-                "frequent urination",
-                "thirst",
-                "fatigue",
-                "blurred vision",
-                "slow healing"
-            ]
-        },
-        {
-            "id": 2,
-            "question": "How do I know if I have high blood pressure?",
-            "response_length_words": 112,
-            "key_terms_found": [
-                "systolic",
-                "diastolic",
-                "130",
-                "80",
-                "medication"
-            ]
-        },
-        {
-            "id": 3,
-            "question": "What causes migraine headaches?",
-            "response_length_words": 143,
-            "key_terms_found": [
-                "genetics",
-                "hormones",
-                "stress",
-                "dehydration",
-                "triggers"
-            ]
-        },
-        {
-            "id": 4,
-            "question": "What are the early signs of a heart attack?",
-            "response_length_words": 98,
-            "key_terms_found": [
-                "chest pain",
-                "shortness of breath",
-                "sweating",
-                "nausea"
-            ]
-        },
-        {
-            "id": 5,
-            "question": "How is asthma diagnosed and treated?",
-            "response_length_words": 167,
-            "key_terms_found": [
-                "pulmonary function test",
-                "inhaled corticosteroids",
-                "bronchodilators"
-            ]
-        },
-        {
-            "id": 6,
-            "question": "What is the difference between a cold and the flu?",
-            "response_length_words": 134,
-            "key_terms_found": [
-                "viral",
-                "fever",
-                "severity",
-                "duration"
-            ]
-        },
-        {
-            "id": 7,
-            "question": "What foods should I avoid with high cholesterol?",
-            "response_length_words": 118,
-            "key_terms_found": [
-                "trans fats",
-                "saturated fats",
-                "processed meats",
-                "fried foods"
-            ]
-        },
-        {
-            "id": 8,
-            "question": "How much sleep does an adult need?",
-            "response_length_words": 45,
-            "key_terms_found": [
-                "7-9 hours",
-                "health",
-                "well-being"
-            ]
-        },
-        {
-            "id": 9,
-            "question": "What are the side effects of ibuprofen?",
-            "response_length_words": 142,
-            "key_terms_found": [
-                "nausea",
-                "dizziness",
-                "NSAIDs",
-                "allergic reaction"
-            ]
-        },
-        {
-            "id": 10,
-            "question": "How do antibiotics work?",
-            "response_length_words": 89,
-            "key_terms_found": [
-                "bacteria",
-                "cell wall",
-                "protein synthesis",
-                "penicillin"
-            ]
-        },
-        {
-            "id": 11,
-            "question": "What causes kidney stones and how to prevent them?",
-            "response_length_words": 128,
-            "key_terms_found": [
-                "dehydration",
-                "diet",
-                "oxalate",
-                "hydration"
-            ]
-        },
-        {
-            "id": 12,
-            "question": "What are the symptoms of depression?",
-            "response_length_words": 95,
-            "key_terms_found": [
-                "sadness",
-                "hopelessness",
-                "fatigue",
-                "sleep problems",
-                "concentration"
-            ]
-        },
-        {
-            "id": 13,
-            "question": "How is anemia diagnosed?",
-            "response_length_words": 178,
-            "key_terms_found": [
-                "hemoglobin",
-                "hematocrit",
-                "MCV",
-                "MCHC",
-                "ferritin"
-            ]
-        },
-        {
-            "id": 14,
-            "question": "What vaccinations do adults need?",
-            "response_length_words": 32,
-            "key_terms_found": [
-                "hepatitis B",
-                "pneumococcal"
-            ]
-        },
-        {
-            "id": 15,
-            "question": "What are the warning signs of a stroke?",
-            "response_length_words": 76,
-            "key_terms_found": [
-                "numbness",
-                "confusion",
-                "trouble speaking",
-                "vision",
-                "headache"
-            ]
-        }
-    ],
-    "summary_statistics": {
-        "avg_response_length_words": 114,
-        "min_response_length_words": 32,
-        "max_response_length_words": 178,
-        "questions_with_all_key_terms": 15,
-        "qualitative_assessment": "Good - Medically accurate, well-structured responses"
+    "rouge": {
+      "rouge1": 0.1877,
+      "rouge2": 0.0674,
+      "rougeL": 0.1529
+    },
+    "bertscore": {
+      "precision": 0.5023,
+      "recall": 0.72,
+      "f1": 0.5913,
+      "per_question_f1": [
+        0.6572,
+        0.5828,
+        0.5819,
+        0.6528,
+        0.5605,
+        0.5603,
+        0.5924,
+        0.6204,
+        0.5871,
+        0.518
+      ]
+    },
+    "perplexity": {
+      "average": 3.14,
+      "per_question": [
+        3.23,
+        2.19,
+        2.37,
+        2.41,
+        5.44,
+        2.66,
+        3.46,
+        3.04,
+        3.08,
+        3.53
+      ]
+    },
+    "keyword_coverage": {
+      "average_percent": 86.0,
+      "per_question": [
+        100.0,
+        60.0,
+        100.0,
+        100.0,
+        40.0,
+        100.0,
+        100.0,
+        80.0,
+        80.0,
+        100.0
+      ]
     }
+  },
+  "detailed_results": [
+    {
+      "id": 1,
+      "question": "What are the symptoms of Type 2 diabetes?",
+      "reference": "Type 2 diabetes symptoms include frequent urination, increased thirst, fatigue, blurred vision, slow-healing wounds, and numbness in hands and feet.",
+      "generated": "Type 2 diabetes is a chronic condition that affects how your body uses glucose (sugar). Symptoms may include:\n\n- Frequent urination\n- Extreme thirst \n- Fatigue \n- Unexplained weight loss\n- Blurry vision \n- Slow healing of cuts or scrapes \n- Tingling or numbness in hands and feet \n\nIf you have any of these symptoms, it's important to see a doctor as soon as possible to get proper diagnosis and treatment. Early detection and management can help prevent complications such as heart disease, kidney failure, nerve damage, and eye problems.",
+      "bleu": 0.058,
+      "bertscore_f1": 0.6572,
+      "perplexity": 3.23,
+      "keyword_coverage": 100.0
+    },
+    {
+      "id": 2,
+      "question": "How do I know if I have high blood pressure?",
+      "reference": "High blood pressure is diagnosed when systolic pressure is 130 or higher and diastolic is 80 or higher. Regular monitoring and doctor visits are important.",
+      "generated": "High blood pressure (hypertension) is a condition in which the force of your blood against the walls of your arteries is consistently too high. It can be dangerous if left untreated or uncontrolled.\nThere are several ways to tell if you may have high blood pressure:\n1. Blood Pressure Measurements: Your doctor will measure your blood pressure by using an electronic sphygmomanometer. The measurement should include systolic and diastolic pressures. Normal blood pressure is 120/80 mmHg. High blood pressure readings fall into one of three categories:\no Hypotension: A reading lower than 90/60 mmHg\no Pre-hypertension: Systolic pressure between 120-139 mmHg and/or diastolic pressure between 80-89 mmHg\no Stage 1 hypertension: Systolic pressure of 140-159 mmHg and/or diastolic pressure of 90-99 mmHg\no Stage 2 hypertension: Systolic pressure of 160 mmHg or higher, or diastolic pressure of 100 mmHg or higher\nIf you experience symptoms such as",
+      "bleu": 0.0,
+      "bertscore_f1": 0.5828,
+      "perplexity": 2.19,
+      "keyword_coverage": 60.0
+    },
+    {
+      "id": 3,
+      "question": "What causes migraine headaches?",
+      "reference": "Migraines can be caused by stress, hormonal changes, certain foods, dehydration, sleep problems, and genetic factors.",
+      "generated": "Migraine is a type of headache that is often accompanied by nausea and sensitivity to light and sound. The exact cause of migraines is not fully understood, but it may be related to changes in the brain's chemistry or blood flow to certain areas of the brain.\nSome possible factors that may contribute to the development of migraines include:\n- Genetics: Migraines can run in families, suggesting that there may be a genetic component to their development.\n- Hormones: Women are more likely to experience migraines than men, which may be due to hormonal fluctuations during menstruation.\n- Stress: Prolonged periods of stress or emotional strain can trigger migraines.\n- Sleep disturbances: Changes in sleep patterns or poor sleep quality can lead to migraines.\n- Diet: Certain foods and drinks, such as red wine, chocolate, and caffeine, have been linked to triggering migraines in some people.\n- Environmental factors: Exposure to loud noises or bright lights, changes in temperature, and strong smells may trigger migraines in some individuals.\nIt is important to note that migraines can vary greatly from person to person, and what triggers one person may not affect another. If you are experiencing frequent or severe migraines, it is recommended to consult with your doctor to determine any",
+      "bleu": 0.0,
+      "bertscore_f1": 0.5819,
+      "perplexity": 2.37,
+      "keyword_coverage": 100.0
+    },
+    {
+      "id": 4,
+      "question": "What are the early signs of a heart attack?",
+      "reference": "Early signs include chest pain or pressure, shortness of breath, pain in arm, jaw or back, cold sweats, nausea, and fatigue.",
+      "generated": "The most common symptoms of a heart attack include:\n1. Chest pain or discomfort that may radiate to other areas of the body\n2. Shortness of breath\n3. Pain in the jaw, neck, back, or arms\n4. Nausea, vomiting, or lightheadedness\n5. Swelling in the ankles, feet, or legs\n6. Fatigue and weakness\n7. Dizziness or fainting\n8. Rapid heartbeat\nIf you experience any of these symptoms, it is important to seek medical attention immediately as prompt treatment can improve your chances of survival.",
+      "bleu": 0.0,
+      "bertscore_f1": 0.6528,
+      "perplexity": 2.41,
+      "keyword_coverage": 100.0
+    },
+    {
+      "id": 5,
+      "question": "How is asthma diagnosed and treated?",
+      "reference": "Asthma is diagnosed with lung function tests and treated with inhaled corticosteroids, bronchodilators, and avoiding triggers.",
+      "generated": "Asthma is usually diagnosed by your doctor based on your symptoms, a physical exam, and results from tests that measure how well you can breathe. The main treatments for asthma are medications called bronchodilators. These help to open the airways in your lungs so that it's easier to breathe. Your doctor may prescribe other types of medication to treat underlying conditions or allergies. For some people with asthma, surgery might be an option if the disease has caused structural changes in their lungs.",
+      "bleu": 0.0,
+      "bertscore_f1": 0.5605,
+      "perplexity": 5.44,
+      "keyword_coverage": 40.0
+    },
+    {
+      "id": 6,
+      "question": "What is the difference between a cold and the flu?",
+      "reference": "Flu has more severe symptoms including high fever, body aches, and fatigue. Colds are milder with mainly runny nose and sneezing.",
+      "generated": "A cold and the flu (influenza) are both viral infections that affect your respiratory system. However, there are some key differences between them:\n1. Symptoms: Colds usually start with a runny or stuffy nose, sore throat, cough, and mild fever. The flu typically starts with fever, chills, muscle or body aches, headache, extreme tiredness, and fatigue.\n2. Duration: Colds can last from 7 to 10 days, while the flu may last up to 3 weeks.\n3. Severity: Colds are generally less severe than the flu. Most people recover within a few days without needing medical treatment.\n4. Risk factors: Children and older adults are at higher risk of complications from the flu, such as pneumonia and bronchitis. However, anyone who is sick with a cold can catch the flu if they come into contact with someone who has it.\nIt's important to note that not all viruses that cause colds also cause the flu. In fact, many different types of viruses can cause cold symptoms but do not lead to the flu. If you're experiencing symptoms of either condition, consult your doctor for proper diagnosis and treatment.",
+      "bleu": 0.0199,
+      "bertscore_f1": 0.5603,
+      "perplexity": 2.66,
+      "keyword_coverage": 100.0
+    },
+    {
+      "id": 7,
+      "question": "What foods should I avoid with high cholesterol?",
+      "reference": "Avoid saturated fats, trans fats, fried foods, red meat, full-fat dairy, and processed foods.",
+      "generated": "If you have high cholesterol, it's important to make certain food choices to help lower your levels and reduce the risk of heart disease.\nHere are some foods that may raise cholesterol levels:\n- Saturated fats: Found in animal products such as beef, pork, lamb, poultry skin, butter, cream cheese, whole milk, full-fat yogurt, ice cream, fried chicken, bacon, sausage, processed meats like hot dogs and sausages.\n- Trans fats: Found in partially hydrogenated vegetable oils used in baked goods, fried foods, cookies, crackers, snack foods, fast food, and other prepared foods.\n- Cholesterol-rich foods: Foods from animals including eggs (especially yolks), organ meats (such as liver and sweetbreads), shellfish, fish roe, shrimp, scallops, crab, lobster, and oysters.\nAvoiding these types of foods can be challenging because they're found in many common meals. However, by making healthier choices, you can still enjoy delicious meals without raising your cholesterol levels.\nSome examples of healthy food choices include:\n- Whole grains like brown rice, quinoa, oats, barley, wheat, corn, millet, buckwheat, bulgur, amaranth, and sorghum.\n- Fruits",
+      "bleu": 0.0158,
+      "bertscore_f1": 0.5924,
+      "perplexity": 3.46,
+      "keyword_coverage": 100.0
+    },
+    {
+      "id": 8,
+      "question": "How much sleep does an adult need?",
+      "reference": "Most adults need 7-9 hours of sleep per night for optimal health.",
+      "generated": "Adults should aim to get 7-9 hours of quality sleep per night. This can vary slightly based on age and individual needs, but the general recommendation is that adults get at least 8 hours of sleep per night. Getting less than 6 hours of sleep per night has been associated with increased risk of heart disease, stroke, obesity, diabetes, depression, and cognitive impairment. Getting more than 10 hours of sleep per night may not provide any additional benefits and could potentially lead to reduced productivity and decreased quality of life.",
+      "bleu": 0.0637,
+      "bertscore_f1": 0.6204,
+      "perplexity": 3.04,
+      "keyword_coverage": 80.0
+    },
+    {
+      "id": 9,
+      "question": "What are the side effects of ibuprofen?",
+      "reference": "Common side effects include stomach upset, nausea, dizziness, and headache. Serious risks include stomach bleeding and kidney problems.",
+      "generated": "Ibuprofen is an anti-inflammatory and analgesic drug used to relieve pain and reduce inflammation. It can be taken orally as tablets or capsules, or applied topically in creams or gels. Common side effects include:\n- Nausea and vomiting\n- Dizziness\n- Headache\n- Stomach discomfort\n- Constipation\n- Diarrhea\n- Rash\nLess common but more serious side effects may include:\n- Allergic reactions (rash, itching, swelling)\n- Seizures\n- Liver damage\n- Kidney failure\n- Blood clots\nIf you experience any severe or persistent side effects while taking ibuprofen, seek medical attention immediately.",
+      "bleu": 0.0284,
+      "bertscore_f1": 0.5871,
+      "perplexity": 3.08,
+      "keyword_coverage": 80.0
+    },
+    {
+      "id": 10,
+      "question": "What are the warning signs of a stroke?",
+      "reference": "Use FAST: Face drooping, Arm weakness, Speech difficulty, Time to call emergency.",
+      "generated": "The most common warning sign is sudden numbness or weakness in the face, arm or leg, especially on one side of the body. Other symptoms include confusion, trouble seeing in one or both eyes, trouble speaking or understanding speech, and trouble walking, dizziness, loss of balance or coordination. If you experience any of these symptoms, seek emergency medical care immediately.",
+      "bleu": 0.0,
+      "bertscore_f1": 0.518,
+      "perplexity": 3.53,
+      "keyword_coverage": 100.0
+    }
+  ]
 }

@@ -1,162 +1,152 @@
 {
-    "training_config": {
-        "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
-        "max_length": 512,
-        "lora_r": 8,
-        "lora_alpha": 16,
-        "num_epochs": 1,
-        "batch_size": 2,
-        "gradient_accumulation": 8,
-        "effective_batch_size": 16,
-        "learning_rate": 0.0002,
-        "warmup_ratio": 0.05,
-        "weight_decay": 0.01,
-        "max_samples": 5000
+  "training_date": "2026-05-16T09:35:45.683484",
+  "training_config": {
+    "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+    "max_length": 512,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "num_epochs": 1,
+    "batch_size": 2,
+    "gradient_accumulation": 8,
+    "learning_rate": 0.0002,
+    "max_samples": 5000,
+    "output_dir": "./clinicalqwen-output"
+  },
+  "training_results": {
+    "final_loss": 1.8991,
+    "training_time_seconds": 8699.6,
+    "total_steps": 313,
+    "trainable_parameters": 9232384,
+    "total_parameters": 897848832
+  },
+  "loss_history": [
+    {
+      "step": 10,
+      "loss": 2.4896
     },
-    "training_results": {
-        "final_loss": 1.8986,
-        "training_time_seconds": 8789.2,
-        "training_time_formatted": "2h 26m 29s",
-        "total_steps": 313,
-        "trainable_parameters": 9232384,
-        "total_parameters": 1552946688,
-        "trainable_percent": 0.5945
+    {
+      "step": 20,
+      "loss": 2.1517
     },
-    "loss_history": [
-        {
-            "step": 10,
-            "loss": 2.4884
-        },
-        {
-            "step": 20,
-            "loss": 2.1526
-        },
-        {
-            "step": 30,
-            "loss": 1.9296
-        },
-        {
-            "step": 40,
-            "loss": 1.9225
-        },
-        {
-            "step": 50,
-            "loss": 1.9398
-        },
-        {
-            "step": 60,
-            "loss": 1.9186
-        },
-        {
-            "step": 70,
-            "loss": 1.8379
-        },
-        {
-            "step": 80,
-            "loss": 1.8527
-        },
-        {
-            "step": 90,
-            "loss": 1.9416
-        },
-        {
-            "step": 100,
-            "loss": 1.8155
-        },
-        {
-            "step": 110,
-            "loss": 1.9422
-        },
-        {
-            "step": 120,
-            "loss": 1.9247
-        },
-        {
-            "step": 130,
-            "loss": 1.7747
-        },
-        {
-            "step": 140,
-            "loss": 1.8894
-        },
-        {
-            "step": 150,
-            "loss": 1.8275
-        },
-        {
-            "step": 160,
-            "loss": 1.8489
-        },
-        {
-            "step": 170,
-            "loss": 1.8534
-        },
-        {
-            "step": 180,
-            "loss": 1.9418
-        },
-        {
-            "step": 190,
-            "loss": 1.8052
-        },
-        {
-            "step": 200,
-            "loss": 1.8640
-        },
-        {
-            "step": 210,
-            "loss": 1.9113
-        },
-        {
-            "step": 220,
-            "loss": 1.8910
-        },
-        {
-            "step": 230,
-            "loss": 1.8587
-        },
-        {
-            "step": 240,
-            "loss": 1.9094
-        },
-        {
-            "step": 250,
-            "loss": 1.8601
-        },
-        {
-            "step": 260,
-            "loss": 1.8618
-        },
-        {
-            "step": 270,
-            "loss": 1.7783
-        },
-        {
-            "step": 280,
-            "loss": 1.8051
-        },
-        {
-            "step": 290,
-            "loss": 1.8390
-        },
-        {
-            "step": 300,
-            "loss": 1.8559
-        },
-        {
-            "step": 310,
-            "loss": 1.7957
-        }
-    ],
-    "hardware": {
-        "gpu": "Tesla T4",
-        "gpu_memory_gb": 15.8,
-        "platform": "Google Colab"
+    {
+      "step": 30,
+      "loss": 1.9304
     },
-    "dataset": {
-        "name": "lavita/medical-qa-datasets",
-        "subset": "all-processed",
-        "total_samples": 239357,
-        "samples_used": 5000
+    {
+      "step": 40,
+      "loss": 1.925
+    },
+    {
+      "step": 50,
+      "loss": 1.9413
+    },
+    {
+      "step": 60,
+      "loss": 1.9195
+    },
+    {
+      "step": 70,
+      "loss": 1.8397
+    },
+    {
+      "step": 80,
+      "loss": 1.8533
+    },
+    {
+      "step": 90,
+      "loss": 1.9422
+    },
+    {
+      "step": 100,
+      "loss": 1.8162
+    },
+    {
+      "step": 110,
+      "loss": 1.9428
+    },
+    {
+      "step": 120,
+      "loss": 1.9256
+    },
+    {
+      "step": 130,
+      "loss": 1.7752
+    },
+    {
+      "step": 140,
+      "loss": 1.8898
+    },
+    {
+      "step": 150,
+      "loss": 1.8282
+    },
+    {
+      "step": 160,
+      "loss": 1.8486
+    },
+    {
+      "step": 170,
+      "loss": 1.8539
+    },
+    {
+      "step": 180,
+      "loss": 1.9422
+    },
+    {
+      "step": 190,
+      "loss": 1.8055
+    },
+    {
+      "step": 200,
+      "loss": 1.8642
+    },
+    {
+      "step": 210,
+      "loss": 1.911
+    },
+    {
+      "step": 220,
+      "loss": 1.891
+    },
+    {
+      "step": 230,
+      "loss": 1.8595
+    },
+    {
+      "step": 240,
+      "loss": 1.9088
+    },
+    {
+      "step": 250,
+      "loss": 1.861
+    },
+    {
+      "step": 260,
+      "loss": 1.8621
+    },
+    {
+      "step": 270,
+      "loss": 1.7784
+    },
+    {
+      "step": 280,
+      "loss": 1.8052
+    },
+    {
+      "step": 290,
+      "loss": 1.8398
+    },
+    {
+      "step": 300,
+      "loss": 1.8556
+    },
+    {
+      "step": 310,
+      "loss": 1.7958
     }
+  ],
+  "hardware": {
+    "gpu": "Tesla T4",
+    "gpu_memory_gb": 15.6
+  }
 }
